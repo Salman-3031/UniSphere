@@ -1,11 +1,11 @@
 import React from 'react'
 import Title from '../Title/Title'
-import program_1 from '../../assets/Images/program-1.png'
-import program_2 from '../../assets/Images/program-2.png'
-import program_3 from '../../assets/Images/program-3.png'
-import program_icon_1 from '../../assets/Images/program-icon-1.png'
-import program_icon_2 from '../../assets/Images/program-icon-2.png'
-import program_icon_3 from '../../assets/Images/program-icon-3.png'
+import program_1 from '@/assets/Images/program-1.png'
+import program_2 from '@/assets/Images/program-2.png'
+import program_3 from '@/assets/Images/program-3.png'
+import program_icon_1 from '@/assets/Images/program-icon-1.png'
+import program_icon_2 from '@/assets/Images/program-icon-2.png'
+import program_icon_3 from '@/assets/Images/program-icon-3.png'
 
 const programs = [
     {

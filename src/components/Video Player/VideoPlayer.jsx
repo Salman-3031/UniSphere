@@ -1,5 +1,5 @@
 import React, { useRef, useState } from 'react'
-import Video from '../../assets/1670040626292.mp4'
+import Video from '@/assets/1670040626292.mp4'
 
 
 const VideoPlayer = ({ playState, setplayState }) => {

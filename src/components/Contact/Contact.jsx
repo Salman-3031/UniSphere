@@ -1,10 +1,10 @@
 import React from 'react'
 import Title from '../Title/Title'
-import msg_icon from '../../assets/Images/msg-icon.png'
-import mail_icon from '../../assets/Images/mail-icon.png'
-import phone_icon from '../../assets/Images/phone-icon.png'
-import location_icon from '../../assets/Images/location-icon.png'
-import whiteArrow from '../../assets/Images/white-arrow.png'
+import msg_icon from '@/assets/Images/msg-icon.png'
+import mail_icon from '@/assets/Images/mail-icon.png'
+import phone_icon from '@/assets/Images/phone-icon.png'
+import location_icon from '@/assets/Images/location-icon.png'
+import whiteArrow from '@/assets/Images/white-arrow.png'
 
 const Contact = () => {
     const [result, setResult] = React.useState("");

@@ -1,11 +1,10 @@
 import React from 'react'
 import Title from '../Title/Title'
-import gallery_1 from '../../assets/Images/gallery-1.png'
-import gallery_2 from '../../assets/Images/gallery-2.png'
-import gallery_3 from '../../assets/Images/gallery-3.png'
-import gallery_4 from '../../assets/Images/gallery-4.png'
-import whiteArrow from '../../assets/Images/white-arrow.png'
-
+import gallery_1 from '@/assets/Images/gallery-1.png'
+import gallery_2 from '@/assets/Images/gallery-2.png'
+import gallery_3 from '@/assets/Images/gallery-3.png'
+import gallery_4 from '@/assets/Images/gallery-4.png'
+import whiteArrow from '@/assets/Images/white-arrow.png'
 
 const  galleries = [
     gallery_1, gallery_2, gallery_3, gallery_4

@@ -1,6 +1,6 @@
 import React from 'react'
-import aboutImg from '../../assets/Images/about.png'
-import playIcon from '../../assets/Images/play-icon.png'
+import aboutImg from '@/assets/Images/about.png'
+import playIcon from '@/assets/Images/play-icon.png'
 
 const About = ({setplayState}) => {
   return (

@@ -1,6 +1,6 @@
 import React from 'react'
-import hero from '../../assets/Images/Hero.png'
-import darkArrow from '../../assets/Images/dark-arrow.png'
+// import hero from '@/assets/Images/Hero.png'
+import darkArrow from '@/assets/Images/dark-arrow.png'
 
 const Hero = () => {
     return (

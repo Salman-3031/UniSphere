@@ -1,8 +1,8 @@
 import React from 'react'
-import user1 from '../../assets/Images/user-1.png'
-import user2 from '../../assets/Images/user-2.png'
-import user3 from '../../assets/Images/user-3.png'
-import user4 from '../../assets/Images/user-4.png'
+import user1 from '@/assets/Images/user-1.png'
+import user2 from '@/assets/Images/user-2.png'
+import user3 from '@/assets/Images/user-3.png'
+import user4 from '@/assets/Images/user-4.png'
 
 import Slider from "react-slick";
 import Title from '../Title/Title'

@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
-import logo from '../../assets/Images/logo.png'
+import logo from '@/assets/Images/logo.png'
 import { Link } from 'react-scroll'
-import menu_icon from '../../assets/Images/menu-icon.png'
+import menu_icon from '@/assets/Images/menu-icon.png'
 
 const Navbar = () => {
   const [sticky, setSticky] = useState(false)
